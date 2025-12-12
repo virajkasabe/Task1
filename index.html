@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Responsive Layout Showcase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <div class="brand"><span class="brand-mark">●</span> <span class="brand-text">Responsive Demo</span></div>
+        <nav class="header-nav">
+          <a href="#c1" class="header-link">Showcase</a>
+          <a href="#c3" class="header-link">Carousel</a>
+          <a href="#c5" class="header-link">Actions</a>
+        </nav>
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+      <div class="header-accent"></div>
+    </header>
+
+    <aside id="sidebar" class="sidebar" role="navigation" aria-hidden="false">
+      <nav class="nav">
+        <a href="#c1" class="nav-link">Container 1</a>
+        <a href="#c2" class="nav-link">Container 2</a>
+        <a href="#c3" class="nav-link">Container 3</a>
+        <a href="#c4" class="nav-link">Container 4</a>
+        <a href="#c5" class="nav-link">Container 5</a>
+        <a href="#c6" class="nav-link">Container 6</a>
+      </nav>
+    </aside>
+
+    <div class="drawer-overlay" tabindex="0" aria-hidden="true"></div>
+
+    <main class="content-grid" role="main">
+      <section id="c1" class="container container-1 reveal">
+        <div class="container-header">Container 1 – Image Banner</div>
+        <div class="banner">
+          <img src="https://picsum.photos/1200/600" alt="Banner image" />
+        </div>
+      </section>
+
+      <section id="c2" class="container container-2 reveal">
+        <div class="container-header">Container 2 – Text Block</div>
+        <div class="text-block">
+          <h2>Designing for Every Screen</h2>
+          <p>
+            This layout demonstrates a responsive design that adapts from large
+            desktops to tablets and mobile phones. It balances readability,
+            spacing, and modern visual patterns.
+          </p>
+          <p>
+            Resize the window to see the sidebar transform into a hamburger
+            drawer and containers stack vertically on smaller screens.
+          </p>
+        </div>
+      </section>
+
+      <section id="c3" class="container container-3 reveal" tabindex="0">
+        <div class="container-header">Container 3 – Interactive Carousel</div>
+        <div class="carousel" aria-roledescription="carousel">
+          <div class="slides">
+            <div class="slide"><img src="https://picsum.photos/id/1015/800/500" alt="Slide 1" /></div>
+            <div class="slide"><img src="https://picsum.photos/id/1024/800/500" alt="Slide 2" /></div>
+            <div class="slide"><img src="https://picsum.photos/id/1035/800/500" alt="Slide 3" /></div>
+          </div>
+          <button class="carousel-btn prev" aria-label="Previous slide"><span class="btn-icon">‹</span></button>
+          <button class="carousel-btn next" aria-label="Next slide"><span class="btn-icon">›</span></button>
+          <div class="carousel-dots" role="tablist" aria-label="Carousel pagination"></div>
+        </div>
+      </section>
+
+      <section id="c4" class="container container-4 reveal">
+        <div class="container-header">Container 4 – Static Content</div>
+        <div class="static-content">
+          <img src="https://picsum.photos/id/1005/600/400" alt="Static visual" />
+          <div class="static-text">
+            <h3>Clean Layout Structure</h3>
+            <p>
+              Grid and Flexbox are used to align containers and content. Images are
+              responsive with object-fit, and text scales for readability.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="c5" class="container container-5 reveal">
+        <div class="container-header">Container 5 – Two Buttons</div>
+        <div class="button-row">
+          <button class="btn primary ripple" data-action="A">Button A</button>
+          <button class="btn secondary ripple" data-action="B">Button B</button>
+        </div>
+        <div class="toast" aria-live="polite"></div>
+      </section>
+
+      <section id="c6" class="container container-6 reveal">
+        <div class="container-header">Container 6 – Interactive Element</div>
+        <div class="interactive">
+          <div class="interactive-controls">
+            <label for="scaleRange">Scale</label>
+            <input id="scaleRange" type="range" min="75" max="125" value="100" />
+          </div>
+          <div class="interactive-box">
+            <img src="https://picsum.photos/id/1043/500/500" alt="Interactive" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
